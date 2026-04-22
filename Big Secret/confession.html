@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Confession</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #a8e0ff, #d0f0ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Envelope */
+    .envelope {
+      width: 500px;
+      height: 400px;
+      background: #8b0000;
+      margin: auto;
+      border-radius: 6px;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.3s;
+    }
+
+    .envelope:hover {
+      transform: scale(1.1);
+    }
+
+    .envelope::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      border-left: 70px solid transparent;
+      border-right: 70px solid transparent;
+      border-bottom: 45px solid #a00000;
+    }
+
+    .open-text {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    /* Message Box */
+    .message-box {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      height: 70vh; /* responsive height */
+      overflow-y: auto; /* scroll if long */
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      text-align: left;
+    }
+
+    .message-box p {
+      font-size: 16px;
+      line-height: 1.6;
+      white-space: pre-line; /* keeps spacing */
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 500px) {
+      .message-box {
+        height: 75vh;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- FIRST SCREEN -->
+  <div id="homeScreen">
+    <div class="envelope" onclick="openMessage()"></div>
+    <div class="open-text">OPEN IT</div>
+  </div>
+
+  <!-- CONFESSION SCREEN -->
+  <div id="messageScreen" class="hidden">
+    <div class="message-box">
+      <p>
+Hello gabb, I hope you're doing well.
+
+I’ve something to tell..
+
+hello good evening or good morning kung anong oras ko man 'to i send sa'yo pero I'm going to start writing my feelings about you now (Tuesday, April 21, 11:36) I'm not really sure if kelan ko pa ito ma se-send but, to go to my point, yeah obvious na naman siguro sa intro ng website diba, the question portion HAHAHAH kidding aside—I really want you, not that gustong makuha ganon but i admire you a lot in simplest term, "Crush kita" pero bakit ang random din, I can't explain din kung bakit, sobrang clingy rin kasi ng tao na'to ay. to be honest akala ko infatuation, like ina-admire lang kita want ko lang presence mo but habang tumatagal parang hindi na infatuation to, attachment na ata HAHAHA, well since g10 naman clingy kana talaga and that time sobrang naiinis pa'ko then suddenly, nung nanood ako ng laro mo sa basketball—the day na may something na bigla ko nalang naramdaman, then i concluded na ok parang crush kita like ahhh. it was so unexpected, even frank hindi n'ya rin na expect. And one day ko ni process sa utak ko kung ano ba talaga 'yung nararamdaman ko, and napatunayan ko na yeah, crush na nga ata kita. Then after non, hindi na'ko nag absent sa panonood ng liga everytime na may laro ka, kahit sa dagatan pa or kahit last game pa, i really want to watch you playing basketball—the field you're good at. tapos kada matatapos laro n'yo, lagi akong nag cha-chat sa'yo like compliment or minsan asar ganon kasi i really want na magkaroon ako ng interaction sa'yo, tapos after n'ya kapag mag sasabi ka sa'kin ng word "baby, kiss muna" parang hindi na'ko naiinis, parang ni ro-romanticize ko na, like binibigay ng meaning, which is mali, because hindi naman talaga 'yun 'yung intent mo, alam ko naman na sarcasms lang 'yon pag sinasabihan mo'ko ng baby ganon. hindi ako nag e-expect ng feelings in return ha, i really want to release my feelings lang talaga, since malapit na rin ang graduation, nag take ako ng risk to confess but hindi ako mag e-expect promise 'yan, because hindi lahat ng bagay na re-reciprocate, and alam ko this point, tinatamad ka nang basahin 'to dahil ang haba na, tamad ka pa naman mag basa. i really want yo cherish na rin 'yung mga time na may small interactions tayo, and 'yung mga time na you're giving me some compliments. among of all my crush, hindi ko alam bakit sa'yo ako pinaka na-attach ng ganito, and for sure after ko i send 'to everything will change, and i was scared if every mangyayari 'yon, and kaya rin ako mag co-confess kasi nga 'yung sinabi ni frank na after shs life hindi na tayo masyado mag uusap sa college, dahil may iba't-ibang pakikisamahan na ulit tayo, and that give me a Courage to confess my feelings. i hope na after mo mabasa 'to nothing will change promise 'yan whatever you're response is, i will accept though i will accept it in advance na you're not gonna reciprocate it and it's ok, because choice mo 'yan and I'm not forcing you to love or chose me. 'yun lang gabbb, i really like you. and advance congratulations na rin sa graduation 😊😊
+‎
+‎i hope na this will be confidential please kahit kanino, wag mo na sabihin kahit sa kambal mo, I'm afraid na baka pag tawanan lang nila ako after nila mabasa, i hope na you will keep it yourself nalang, and hindi sasabihin sa iba, kasi para sa'yo naman talaga 'tong confession ko. good night gabb, thankyou for you time, i will wait for your response. love lots!!
+‎
+‎wow peace ✌️😚🫰 my best basketball player
+‎
+‎written 04/21/2026 11:36pm
+‎sent on 05/13/2026 💙
+
+I like you. A lot.
+
+You make my days better without even trying. (over naman HAHAHAH)
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function openMessage() {
+    document.getElementById("homeScreen").classList.add("hidden");
+    document.getElementById("messageScreen").classList.remove("hidden");
+  }
+</script>
+
+</body>
+</html>
